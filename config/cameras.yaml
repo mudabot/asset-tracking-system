@@ -1,0 +1,6 @@
+cameras:
+  cam1:
+    source: 0                 # webcam index, video path, or stream URL
+    width: 1280
+    height: 720
+    homography_file: config/homography_cam1.npy   # created in Step 10

@@ -1,0 +1,10 @@
+model:
+  weights: yolo26n.pt            # pretrained COCO baseline; later models/asset_detector/best.pt
+  tracker: bytetrack.yaml
+  confidence: 0.4
+  classes: [0, 24, 56, 63]       # person, backpack, chair, laptop (COCO IDs)
+database:
+  path: data/asset_tracking.db
+alerts:
+  after_hours: ["18:00", "07:00"]
+  missing_after_minutes: 10

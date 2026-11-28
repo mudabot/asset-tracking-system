@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+*.db
+# large files
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.mov
+data/datasets/source/*
+data/datasets/merged/*
+data/raw_videos/*
+runs/*
+!**/.gitkeep

@@ -1,0 +1,11 @@
+# Polygons in floor metres (x, y). Replace placeholders after measuring the room.
+zones:
+  seating_desk_area:
+    polygon: [[0, 0], [6, 0], [6, 5], [0, 5]]
+    allowed: true
+  front_podium:
+    polygon: [[0, 5], [6, 5], [6, 7], [0, 7]]
+    allowed: true
+  door_exit:
+    polygon: [[6, 0], [7, 0], [7, 2], [6, 2]]
+    allowed: false      # entering this zone triggers an unauthorized-exit alert
